@@ -26,6 +26,7 @@ JAVA-unversity/
     ├── docker-compose.yml    # 一键启动 app，可选 mysql profile
     ├── .dockerignore
     ├── deploy/               # 备份、健康检查、Nginx 反代示例、MySQL 配置模板
+    ├── 报告/                 # 八份实验报告（docx，实验一～八）
     ├── src/main/java/com/demo/university/
     │   ├── common/           # 通用响应、异常、分页、密码工具
     │   ├── config/           # 数据源、过滤器、监听、配置
@@ -79,6 +80,11 @@ docker compose --profile mysql up -d --build   # 如需 MySQL
 | 学生 | 自行注册 | — | 注册接口 `POST /api/auth/register` |
 
 > 演示账号仅用于本地实验，正式部署前请修改默认密码并按 DEPLOY.md 完成安全加固。
+
+## 实验报告
+
+课程八次实验的报告（Word 文档）统一放在 `University/报告/` 目录，对应实验一～八；
+配套部署文档见根目录 [DEPLOY.md](./DEPLOY.md)。
 
 ## 部署与运维
 
